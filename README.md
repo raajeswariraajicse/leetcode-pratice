@@ -39,6 +39,7 @@
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0023-merge-k-sorted-lists) |
 | [0061-rotate-list](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0061-rotate-list) |
+| [0206-reverse-linked-list](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0206-reverse-linked-list) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -121,4 +122,8 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0322-coin-change) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
