@@ -68,6 +68,7 @@
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0020-valid-parentheses) |
 | [0344-reverse-string](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0344-reverse-string) |
 | [0541-reverse-string-ii](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0541-reverse-string-ii) |
 | [1048-longest-string-chain](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/1048-longest-string-chain) |
@@ -126,4 +127,12 @@
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0206-reverse-linked-list) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
