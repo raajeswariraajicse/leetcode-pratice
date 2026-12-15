@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0001-two-sum) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0164-maximum-gap](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0164-maximum-gap) |
 | [0198-house-robber](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0213-house-robber-ii) |
@@ -101,6 +102,7 @@
 ## Math
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0268-missing-number](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0371-sum-of-two-integers) |
 ## Bit Manipulation
@@ -131,6 +133,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0020-valid-parentheses) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Bracket Sequences
 |  |
 | ------- |
