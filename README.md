@@ -70,6 +70,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0020-valid-parentheses) |
+| [0227-basic-calculator-ii](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0227-basic-calculator-ii) |
 | [0344-reverse-string](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0344-reverse-string) |
 | [0541-reverse-string-ii](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0541-reverse-string-ii) |
 | [1048-longest-string-chain](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/1048-longest-string-chain) |
@@ -103,6 +104,7 @@
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0227-basic-calculator-ii](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0227-basic-calculator-ii) |
 | [0268-missing-number](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0371-sum-of-two-integers) |
 ## Bit Manipulation
@@ -134,6 +136,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0020-valid-parentheses) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0227-basic-calculator-ii](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0227-basic-calculator-ii) |
 ## Bracket Sequences
 |  |
 | ------- |
