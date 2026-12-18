@@ -11,6 +11,7 @@
 | [0213-house-robber-ii](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0213-house-robber-ii) |
 | [0268-missing-number](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0268-missing-number) |
 | [0322-coin-change](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0322-coin-change) |
+| [0682-baseball-game](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0682-baseball-game) |
 | [1048-longest-string-chain](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/1048-longest-string-chain) |
 ## Hash Table
 |  |
@@ -137,8 +138,13 @@
 | [0020-valid-parentheses](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0020-valid-parentheses) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0227-basic-calculator-ii](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0227-basic-calculator-ii) |
+| [0682-baseball-game](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0682-baseball-game) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0020-valid-parentheses) |
+## Simulation
+|  |
+| ------- |
+| [0682-baseball-game](https://github.com/raajeswariraajicse/leetcode-pratice/tree/master/0682-baseball-game) |
 <!---LeetCode Topics End-->
